@@ -2167,7 +2167,7 @@ export default function RecipesPage() {
                         />
                       </div>
                       <div>
-                        <h2 className="text-xl sm:text-2xl lg:text-2xl xl:text-3xl font-bold font-barlow-condensed uppercase text-[#064823] tracking-wide">
+                        <h2 className="text-2xl sm:text-3xl lg:text-3xl xl:text-4xl font-bold font-barlow-condensed uppercase text-[#064823] tracking-wide">
                           {part.name} RECIPES
                         </h2>
                         <p className="text-[11px] sm:text-sm lg:text-xs xl:text-sm font-medium text-slate-600 font-manrope">
@@ -2201,7 +2201,7 @@ export default function RecipesPage() {
                             );
                           }
                         }}
-                        className="w-full bg-white rounded-2xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.08)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.14)] transition-all duration-300 group flex flex-col select-none cursor-pointer border border-slate-200/90 ring-1 ring-black/[0.04]"
+                        className="w-full bg-white rounded-2xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.08)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.14)] transition-all duration-300 group flex flex-col select-none cursor-pointer border border-slate-300/80 ring-1 ring-black/[0.06]"
                       >
                         {/* Compact 16:9.5 Image Header */}
                         <div className="relative aspect-[16/9.5] w-full overflow-hidden bg-slate-100">

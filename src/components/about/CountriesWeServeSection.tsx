@@ -174,7 +174,7 @@ export default function CountriesWeServeSection() {
                       whileHover={{ scale: 1.18, y: -5 }}
                       whileTap={{ scale: 0.95 }}
                       animate={isAutoActive ? { scale: 1.12, y: -3 } : { scale: 1, y: 0 }}
-                      className={`flex flex-col items-center justify-center text-center group cursor-pointer relative w-full ${tabletCenterClass}`}
+                      className={`flex flex-col items-center justify-center text-center group relative w-full ${tabletCenterClass}`}
                     >
                       {/* Flag Image - 3D Pop, Auto Wave Glow & Hover Border */}
                       <div className={`relative w-[48px] h-[32px] sm:w-[68px] sm:h-[44px] md:w-[76px] md:h-[48px] lg:w-[3.8vw] lg:h-[2.4vw] rounded-md sm:rounded-lg lg:rounded-[0.5vw] overflow-hidden transition-all duration-300 ${
@@ -330,7 +330,7 @@ export default function CountriesWeServeSection() {
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ type: "spring", stiffness: 90, damping: 14, delay: 0.35 }}
                 whileHover={{ scale: 1.04, y: -6 }}
-                className="absolute -bottom-2 sm:-bottom-4 lg:-bottom-[0.8vw] -right-[5%] sm:-right-[4%] lg:-right-[3%] w-[300px] sm:w-[420px] md:w-[460px] lg:w-[33.5vw] z-20 pointer-events-auto cursor-pointer"
+                className="absolute -bottom-2 sm:-bottom-4 lg:-bottom-[0.8vw] -right-[5%] sm:-right-[4%] lg:-right-[3%] w-[300px] sm:w-[420px] md:w-[460px] lg:w-[33.5vw] z-20 pointer-events-auto"
               >
                 <Image
                   src="/AboutUs/countries-serve/packed-product.webp"

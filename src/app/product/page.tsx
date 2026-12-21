@@ -587,32 +587,8 @@ function ProductDetailExperience({ initialPart }: { initialPart: string }) {
             </p>
           </div>
 
-          {/* Top Right Nutrition Card (Desktop only) */}
-          <div className="hidden lg:block absolute top-[1.2rem] lg:top-[1.6rem] xl:top-[2rem] 2xl:top-[2.4rem] right-[3vw]">
-            <Image
-              src="/Product/details/section-images/nutrition-information.svg"
-              alt="Nutrition information card"
-              width={350}
-              height={150}
-              className="w-[180px] sm:w-[360px] lg:w-[17vw] max-w-[340px] h-auto object-contain drop-shadow-2xl"
-              priority
-            />
-          </div>
-
-          {/* Leaf - Pure natural nutrition */}
-          <div className="hidden lg:block absolute top-[calc(1.2rem+8.2vw)] lg:top-[calc(1.6rem+8.4vw)] xl:top-[calc(2rem+7.5vw)] 2xl:top-[calc(2.4rem+7vw)] right-[6.5vw]">
-            <Image
-              src="/Product/details/section-images/pure-natural-nutrition.webp"
-              alt="Leaf - Pure nutritional information"
-              width={350}
-              height={150}
-              className="w-[180px] sm:w-[360px] lg:w-[9vw] max-w-[170px] h-auto object-contain drop-shadow-2xl"
-              priority
-            />
-          </div>
-
           {/* Benefits */}
-          <div className="hidden lg:block absolute top-[calc(1.2rem+13.8vw)] lg:top-[calc(1.6rem+13.6vw)] xl:top-[calc(2rem+12.8vw)] 2xl:top-[calc(2.4rem+12vw)] right-[6.5vw]">
+          <div className="hidden lg:block absolute top-1/2 -translate-y-1/2 right-[5vw]">
             <Image
               src="/Product/details/section-images/benefits-texts.svg"
               alt="Benefits"
@@ -1032,52 +1008,16 @@ function ProductDetailExperience({ initialPart }: { initialPart: string }) {
 
           {/* Bottom Row */}
           <div className="relative z-30 w-full flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-[1.5vw] pt-5 sm:pt-6 lg:pt-0">
-            {/* 1. Bottom Left Recipe Card */}
-            <div className="relative w-full max-w-[350px] sm:max-w-[420px] lg:max-w-none lg:w-[21.5vw] bg-[#FDFBF2] rounded-2xl lg:rounded-[1vw] shadow-lg border border-white/80 flex items-center gap-3 lg:gap-[0.8vw] p-2.5 sm:p-3 lg:p-0 order-3 lg:order-1">
-              <div className="absolute -top-3 -left-3 lg:-top-[0.8vw] lg:left-[0.25vw] lg:top-[0.25vw] w-10 h-10 lg:w-[1.85vw] lg:h-[1.85vw] rounded-full shadow-md flex items-center justify-center z-40">
-                <Image
-                  src="/Product/details/section-images/chef-icon.svg"
-                  alt="Chef Icon"
-                  width={50}
-                  height={50}
-                  className="w-full h-full object-contain"
-                />
-              </div>
-
-              <div className="w-20 h-20 lg:w-[9.2vw] lg:h-[7.2vw] rounded-xl lg:rounded-l-[1vw] lg:rounded-r-none overflow-hidden relative shrink-0 shadow-sm">
-                <Image
-                  src={firstRecipe?.img || '/Product/details/bottomCard.webp'}
-                  alt={firstRecipe?.title || 'Recipe'}
-                  fill
-                  className="object-cover"
-                />
-              </div>
-
-              <div className="flex-1 min-w-0 flex flex-col justify-center">
-                <span className="text-xs lg:text-[0.85vw] font-bold text-[#E31E24] uppercase tracking-widest leading-none">
-                  WHAT'S COOKING?
-                </span>
-                <h5
-                  className="text-xs lg:text-[0.75vw] font-bold text-black leading-tight mt-1 lg:mt-[0.35vw] truncate"
-                  title={firstRecipe?.title || `Spicy Chicken ${currentPart.name} Fry`}
-                >
-                  {firstRecipe?.title || `Spicy Chicken ${currentPart.name} Fry`}
-                </h5>
-                <p
-                  className="text-[10px] lg:text-[0.6vw] font-medium text-slate-900 leading-tight mt-1 lg:mt-[0.2vw] line-clamp-2 max-w-full lg:max-w-[11vw]"
-                  title={firstRecipe?.desc}
-                >
-                  {firstRecipe?.desc || 'A Spicy and flavourful recipe For a perfect family meal.'}
-                </p>
-
-                <Link
-                  href={firstRecipeHref}
-                  className="mt-2 lg:mt-[0.55vw] bg-[#E31E24] hover:bg-[#c9181d] text-white text-[10px] lg:text-[0.6vw] font-extrabold py-1 lg:py-[0.35vw] px-2.5 lg:px-[0.85vw] rounded-md lg:rounded-[0.4vw] uppercase tracking-wider inline-flex items-center gap-1 lg:gap-[0.3vw] shadow transition-colors w-max"
-                >
-                  <span>EXPLORE RECIPE</span>
-                  <span>&rarr;</span>
-                </Link>
-              </div>
+            {/* 1. Bottom Left Nutrition Information Card */}
+            <div className="relative w-full max-w-[350px] sm:max-w-[420px] lg:max-w-none lg:w-[21.5vw] flex items-center justify-center lg:justify-start order-3 lg:order-1">
+              <Image
+                src="/Product/details/section-images/nutrition-information.svg"
+                alt="Nutrition information card"
+                width={350}
+                height={150}
+                className="w-full max-w-[340px] lg:w-[20vw] h-auto object-contain drop-shadow-2xl"
+                priority
+              />
             </div>
 
             {/* 2. Center 4 Feature SVGs (1 single row) */}

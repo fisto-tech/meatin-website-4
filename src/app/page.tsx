@@ -334,7 +334,7 @@ export default function HomePage() {
 
       {/* 3. BRAND STORY / TIMELINE SECTION */}
       <section
-        className="relative w-full pt-6 pb-6 lg:pt-8 lg:pb-8 2xl:pt-10 2xl:pb-10 text-white overflow-hidden"
+        className="relative w-full pt-10 pb-10 lg:pt-14 lg:pb-14 2xl:pt-16 2xl:pb-16 text-white overflow-hidden"
         style={{
           background:
             "radial-gradient(50% 50% at 50% 50%, rgba(103, 190, 71, 0.68) 0%, #094824 100%)",
@@ -370,10 +370,6 @@ export default function HomePage() {
               More Than Meat. 
               <span className="text-[#F7840F]"> It&apos;s{" "} Our Promise.</span> 
             </h2>
-            <p className="text-[#F6F5F0]/90 text-xs sm:text-sm xl:text-sm 2xl:text-base max-w-2xl mx-auto font-manrope font-semibold leading-relaxed">
-              From farm to fork, every step we take is guided by science, driven
-              by care and delivered with trust.
-            </p>
           </motion.div>
 
           {/* Timeline Cards Grid with Alternating Staggered Heights */}
@@ -391,10 +387,10 @@ export default function HomePage() {
                   variants={fadeInUp}
                   whileHover={{ scale: 1.05, zIndex: 30 }}
                   transition={{ duration: 0.3 }}
-                  className={`bg-white rounded-[18px] 2xl:rounded-[20px] border border-white/80 shadow-lg hover:shadow-2xl flex flex-col justify-between h-max overflow-hidden group min-h-[270px] xl:min-h-[270px] 2xl:min-h-[335px] relative ${idx % 2 === 0 ? 'xl:-mt-4 2xl:-mt-8' : 'xl:mt-4 2xl:mt-8'}`}
+                  className={`bg-white rounded-[18px] 2xl:rounded-[20px] border border-white/80 shadow-lg hover:shadow-2xl flex flex-col justify-between h-max overflow-hidden group relative ${idx % 2 === 0 ? 'xl:-mt-4 2xl:-mt-8' : 'xl:mt-4 2xl:mt-8'}`}
                 >
                   {/* Top Image Frame (with icon and title inside) */}
-                  <div className="relative w-full h-[210px] xl:h-[210px] 2xl:h-[265px] overflow-hidden flex flex-col justify-end pb-3.5 2xl:pb-4 items-center">
+                  <div className="relative w-full h-[260px] xl:h-[270px] 2xl:h-[330px] overflow-hidden flex flex-col justify-end pb-4 2xl:pb-5 items-center">
                     <Image
                       src={step.image}
                       alt={step.title}
@@ -418,13 +414,6 @@ export default function HomePage() {
                     <h4 className="relative z-20 text-[#064823] font-extrabold text-[0.82rem] xl:text-[0.82rem] 2xl:text-[1.05rem] tracking-wide uppercase font-manrope leading-[1.3] text-center px-1.5 max-w-[95%]">
                       {step.title}
                     </h4>
-                  </div>
-
-                  {/* Bottom Text Panel */}
-                  <div className="bg-white pb-3.5 xl:pb-3.5 2xl:pb-6 px-3 flex-1 flex flex-col items-center justify-start text-center relative z-20 -mt-px">
-                    <p className="text-[#3A3A3A] text-[0.72rem] xl:text-[0.72rem] 2xl:text-[0.83rem] font-semibold leading-snug font-manrope max-w-[170px] 2xl:max-w-[195px] mx-auto">
-                      {step.desc}
-                    </p>
                   </div>
                 </motion.div>
               );
