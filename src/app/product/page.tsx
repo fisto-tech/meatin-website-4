@@ -563,7 +563,7 @@ function ProductDetailExperience({ initialPart }: { initialPart: string }) {
             </button>
 
             {/* Decorative leaf cluster - centered horizontally under the button */}
-            <div className="absolute left-1/2 -translate-x-1/2 top-full mt-7 sm:mt-9 lg:mt-11 w-[70px] sm:w-[85px] lg:w-[7.5vw] max-w-[125px] h-auto opacity-85 pointer-events-none select-none">
+            <div className="absolute left-1/2 -translate-x-1/2 top-full mt-10 sm:mt-14 lg:mt-28 xl:mt-32 2xl:mt-36 w-[70px] sm:w-[85px] lg:w-[7.5vw] max-w-[125px] h-auto opacity-85 pointer-events-none select-none">
               <Image
                 src="/Product/details/section-images/two-leaves-images.webp"
                 alt="Natural Leaves"
@@ -588,7 +588,7 @@ function ProductDetailExperience({ initialPart }: { initialPart: string }) {
           </div>
 
           {/* Benefits */}
-          <div className="hidden lg:block absolute top-1/2 -translate-y-1/2 right-[5vw]">
+          <div className="hidden lg:block absolute top-[38%] -translate-y-1/2 right-[5vw]">
             <Image
               src="/Product/details/section-images/benefits-texts.svg"
               alt="Benefits"

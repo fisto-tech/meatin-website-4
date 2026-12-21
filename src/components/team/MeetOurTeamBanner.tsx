@@ -29,7 +29,7 @@ export default function MeetOurTeamBanner() {
           <img
             src="/MeetOurTeam/banner/neet-out-team-banner-people-image.webp"
             alt="MEATiN Team Members"
-            className="w-full h-full object-cover object-bottom"
+            className="w-full h-full object-contain object-bottom"
           />
         </div>
 
@@ -48,7 +48,7 @@ export default function MeetOurTeamBanner() {
           <img
             src="/MeetOurTeam/banner/neet-out-team-banner-people-image.webp"
             alt="MEATiN Team Members"
-            className="w-full h-full object-cover object-bottom"
+            className="w-full h-full object-contain object-bottom"
           />
         </div>
       </div>
